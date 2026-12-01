@@ -1,0 +1,7 @@
+RootEcho Biomimicry Project — Setup Instructions
+
+The repository currently contains project documentation only; setup steps for
+hardware, software dependencies, and running the robot will be added when
+those details are available.
+
+To get started, review the project overview in the repository's README.md.

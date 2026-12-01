@@ -1,0 +1,7 @@
+RootEcho Biomimicry Project — Usage Instructions
+
+The project is a worm-inspired robot intended to detect crop-damaging larvae.
+Operational instructions are not yet available because no runnable code or
+hardware procedure is documented in this repository.
+
+Check this file for usage instructions as the project implementation develops.
