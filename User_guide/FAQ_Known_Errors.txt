@@ -1,0 +1,13 @@
+RootEcho Biomimicry Project — FAQ and Known Errors
+
+Q: How do I set up or run the project?
+A: See Set_up_instructions.txt and Usage_instructions.txt. Detailed steps are
+   not yet available in this repository.
+
+Q: Where should I report a setup or usage problem?
+A: Record the error message and the steps that caused it, then share them with
+   the project maintainers.
+
+Known errors
+------------
+No known errors are documented yet.
